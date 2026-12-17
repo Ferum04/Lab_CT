@@ -1,0 +1,16 @@
+{
+	"name": "lr1-vet",
+	"main": "src/entry.py",
+	"compatibility_date": "2026-09-01",
+	"compatibility_flags": [
+		"python_workers",
+		"disable_python_external_sdk"
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "lr1-db",
+			"database_id": "bc684fbf-2d0c-4a59-84c4-fcf611ef9e1c"
+		}
+	]
+}
