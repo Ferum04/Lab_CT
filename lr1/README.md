@@ -4,7 +4,7 @@
 - Параметри ЛР1: **В15** — Cloudflare D1, 15 записів, 10 на сторінці, `max-age` 30 с
 - Платформа: Cloudflare Workers + Cloudflare D1
 - Мова: Python (Python Workers)
-- Адреса API: `https://lr1-vet.<піддомен>.workers.dev` ← вписати після `npx wrangler deploy`
+- Адреса API: `https://lr1-vet.lab1-ct.workers.dev`
 
 ## Сутності
 
