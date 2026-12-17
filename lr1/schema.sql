@@ -23,4 +23,4 @@ CREATE TABLE visits (
 
 -- Індекс для запиту 1 (етап 4.4). Спершу заміри БЕЗ нього, потім прибери "-- " на початку рядка нижче,
 -- виконай схему знову й повтори заміри.
--- CREATE INDEX patients_q1 ON patients (species, chipped, weight_kg);
+CREATE INDEX patients_q1 ON patients (species, chipped, weight_kg);
